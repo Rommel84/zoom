@@ -1,0 +1,6 @@
+{
+  "name": "Registro allenamenti – Sci Club Liberi Tutti",
+  "description": "Il diario degli allenamenti degli allenatori dello Sci Club Liberi Tutti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

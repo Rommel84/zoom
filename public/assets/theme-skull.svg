@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="skullGrad" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4f7f4"/>
+      <stop offset="100%" stop-color="#b9cbb0"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#86d6a5"/>
+      <stop offset="100%" stop-color="#2f8f5b"/>
+    </linearGradient>
+  </defs>
+  <!-- Crossed skis behind skull -->
+  <path d="M10 52L54 12" stroke="url(#accentGrad)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M54 52L10 12" stroke="url(#accentGrad)" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Skull cranium -->
+  <path d="M32 10C19.8 10 12 18.2 12 29c0 6.2 3.1 11.4 7.8 14.3V48a4 4 0 0 0 4 4h16.4a4 4 0 0 0 4-4v-4.7C48.9 40.4 52 35.2 52 29c0-10.8-7.8-19-20-19Z" fill="url(#skullGrad)" stroke="#0a0d0b" stroke-width="2.5"/>
+  <!-- Goggle/eye sockets -->
+  <ellipse cx="23.5" cy="29" rx="5.2" ry="5.6" fill="#0a0d0b"/>
+  <ellipse cx="40.5" cy="29" rx="5.2" ry="5.6" fill="#0a0d0b"/>
+  <circle cx="25" cy="27.5" r="1.5" fill="#6fc48f"/>
+  <circle cx="42" cy="27.5" r="1.5" fill="#6fc48f"/>
+  <!-- Nasal cavity -->
+  <path d="M32 34l-2.6 4.8h5.2L32 34Z" fill="#0a0d0b"/>
+  <!-- Teeth -->
+  <line x1="26" y1="45" x2="26" y2="51.5" stroke="#0a0d0b" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="32" y1="45" x2="32" y2="51.5" stroke="#0a0d0b" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="38" y1="45" x2="38" y2="51.5" stroke="#0a0d0b" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
